@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Microsoft Logo</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            background-color: #f5f5f5;
+        }
+
+        .microsoft-logo {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4px;
+            width: 200px;
+            height: 200px;
+        }
+
+        .square {
+            border-radius: 2px;
+        }
+
+        .square.red { 
+            background-color: #F25022; 
+        }
+
+        .square.green { 
+            background-color: #7FBA00; 
+        }
+
+        .square.blue { 
+            background-color: #00A4EF; 
+        }
+
+        .square.yellow { 
+            background-color: #FFB900; 
+        }
+    </style>
+</head>
+<body>
+    <div class="microsoft-logo">
+        <div class="square red"></div>
+        <div class="square green"></div>
+        <div class="square blue"></div>
+        <div class="square yellow"></div>
+    </div>
+</body>
+</html>

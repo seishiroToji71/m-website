@@ -1,0 +1,11 @@
+[user]
+    name = Ali Qahhorov
+    email = seishiroAli71@gmail.com
+[core]
+    autocrlf = input
+    editor = code --wait
+[filter "lfs"]
+    clean = git-lfs clean -- %f
+    smudge = git-lfs smudge -- %f
+    process = git-lfs filter-process
+    required = true
